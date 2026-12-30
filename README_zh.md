@@ -71,11 +71,6 @@ bash run_start.sh
 - **详情与曲线：** 双击 **Live Trace** 中的报文，在 **Plot signal** 选择原始字节或解码信号。可直接使用已保留的匹配报文，勾选 **Follow this CAN ID** 后继续追加。
 - **CSV：** **Record…** 持续录制；**Export CSV…** 导出筛选结果；断开后用 **Open CSV…** 离线查看本应用生成的 CSV。
 
-**开发者文档**
-
-- [CAN 接线说明](docs/接线说明.md)
-- [Quectel Pi 平台资源](https://github.com/Quectel-Pi/)
-
 ---
 
 ## 项目结构

@@ -71,11 +71,6 @@ Before connecting to an external bus, run `ip -br link show can0`. If the interf
 - **Inspect and plot:** Double-click a frame in **Live Trace** and choose a raw byte or decoded signal under **Plot signal**. Plot existing matches and enable **Follow this CAN ID** to keep adding new ones.
 - **CSV:** Use **Record…** to capture continuously or **Export CSV…** to save filtered frames. Disconnect and use **Open CSV…** to view a CSV created by the console.
 
-**Developer documentation**
-
-- [CAN wiring guide](docs/接线说明.md#can-wiring-guide)
-- [Quectel Pi platform resources](https://github.com/Quectel-Pi/)
-
 ---
 
 ## Project Layout
