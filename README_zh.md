@@ -8,7 +8,9 @@ CAN分析控制台在 Quectel Pi M2 上提供经典 CAN 和 CAN FD 的图形化�
 
 ![Quectel Pi M2 上的 CAN分析控制台接收 CAN FD 报文](assets/can-bus-fd-live.png)
 
-**演示视频：** [观看 M2 实机演示（MP4）](assets/demo-can-bus-analyzer.mp4)
+**演示视频**
+
+https://github.com/user-attachments/assets/c8c0c6ee-b241-4dee-a047-f1c5c870b169
 
 ---
 
