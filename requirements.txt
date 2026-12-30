@@ -1,0 +1,3 @@
+PySide6-Essentials>=6.8,<7
+python-can>=4.5,<5
+cantools>=40,<42

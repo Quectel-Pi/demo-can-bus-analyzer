@@ -1,0 +1,11 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: Bench M2
+
+BO_ 1328 BenchPosition: 8 Bench
+ SG_ Position : 0|16@1+ (0.1,0) [0|6553.5] "mm" M2
+ SG_ Sequence : 16|8@1+ (1,0) [0|255] "" M2
