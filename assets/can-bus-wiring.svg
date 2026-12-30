@@ -1,0 +1,32 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1060 250' width='1060' height='250' role='img' aria-labelledby='title description'>
+  <title id='title'>Quectel Pi M2 CAN bench wiring</title>
+  <desc id='description'>The monitor connects to the M2 over HDMI. The 3.3 V logic side goes to the CAN transceiver, which connects to the peer over CANH and CANL. Terminate each physical bus end with 120 ohms.</desc>
+  <rect x='1' y='1' width='1058' height='248' rx='16' fill='#f5f8fc' stroke='#cad5e2'/>
+  <g fill='#fff' stroke='#8092a7' stroke-width='2'>
+    <rect x='24' y='83' width='142' height='82' rx='10'/>
+    <rect x='246' y='83' width='166' height='82' rx='10'/>
+    <rect x='560' y='83' width='170' height='82' rx='10'/>
+    <rect x='860' y='83' width='176' height='82' rx='10'/>
+  </g>
+  <path d='M166 124h80 M412 124h148' fill='none' stroke='#51677f' stroke-width='3'/>
+  <path d='M730 115h130 M730 133h130' fill='none' stroke='#11766f' stroke-width='3'/>
+  <g text-anchor='middle' font-family='Source Han Sans, Liberation Sans, sans-serif' fill='#172a3e'>
+    <g font-size='17' font-weight='700'>
+      <text x='95' y='120'>Display</text>
+      <text x='329' y='120'>Quectel Pi M2</text>
+      <text x='645' y='120'>CAN transceiver</text>
+      <text x='948' y='120'>CAN peer</text>
+    </g>
+    <g font-size='14'>
+      <text x='95' y='144'>HDMI input</text>
+      <text x='329' y='144'>40-pin header</text>
+      <text x='645' y='144'>Logic to bus</text>
+      <text x='948' y='144'>Sensor or USB-CAN</text>
+      <text x='206' y='113'>HDMI</text>
+      <text x='486' y='101'>3.3 V logic</text>
+      <text x='486' y='151'>TXD / RXD / GND</text>
+      <text x='795' y='100'>CANH / CANL</text>
+      <text x='795' y='204'>120 Ω across CANH and CANL at each physical end</text>
+    </g>
+  </g>
+</svg>
